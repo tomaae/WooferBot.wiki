@@ -17,23 +17,32 @@ Mascot configuration file is used to map global names to custom images and confi
 Example:
 ```
 {
-    "Idle": {
-        "Image": "idle.png"
+    "Images": {
+        "Idle": {
+            "Image": "idle.png"
+        },
+        "Wave": {
+            "Image": "wave.png",
+            "Time" : 5
+        },
+        "Happy": {
+            "Image": "happy.png",
+            "Time" : 7
+        },
+        "Snack": {
+            "Image": "snack.png",
+            "Time" : 7
+        }
     },
-    "Wave": {
-        "Image": "wave.png",
-        "Audio": "hi.mp3",
-        "Time" : 5
+    "Audio": {
+        "Wave": "hi.mp3",
+        "Happy": "happy.mp3",
+        "Snack": "nom.mp3"
     },
-    "Happy": {
-        "Image": "happy.png",
-        "Audio": "happy.mp3",
-        "Time" : 7
-    },
-    "Snack": {
-        "Image": "snack.png",
-        "Audio": "nom.mp3",
-        "Time" : 7
+    "Styles": {
+        ".corgi|width": "150px",
+        ".alertbox|bottom": "95px",
+        ".alertbox|left": "160px"
     }
 }
 ```
@@ -44,9 +53,14 @@ Example:
 - Happy
 - Snack
 
-*It is recommended to follow list of activities for easier mascot setup.* You can also create additional activities with custom names.
+*It is recommended to follow list of activities for easier mascot setup. You can also create additional activities with custom names (Custom Images and Audio activity names does not have to match).*
 
 ***List of parameters***
 - Image - Image file name (preferred: png for static, gif for animated)
-- Audio - Audio file name associated to activity (preferred: mp3)
 - Time - Image duration (also used for timing in case of animated files)
+- Audio - Audio file name (preferred: mp3)
+
+***List of styles***
+- ".corgi|width" - Width of widest image
+- ".alertbox|bottom" - Message box position from the bottom
+- ".alertbox|left" - Message box position from the left (recommended: ".corgi|width" + 10px)
