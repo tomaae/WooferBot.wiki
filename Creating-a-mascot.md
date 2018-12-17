@@ -23,21 +23,30 @@ Example:
         },
         "Wave": {
             "Image": "wave.png",
-            "Time" : 5
+            "Time": 5
         },
         "Happy": {
             "Image": "happy.png",
-            "Time" : 7
+            "Time": 7
         },
         "Snack": {
             "Image": "snack.png",
-            "Time" : 7
+            "Time": 7
         }
     },
     "Audio": {
-        "Wave": "hi.mp3",
-        "Happy": "happy.mp3",
-        "Snack": "nom.mp3"
+        "Wave": {
+            "Audio": "hi.mp3",
+            "Volume": 0.2
+        },
+        "Happy": {
+            "Audio": "happy.mp3",
+            "Volume": 0.2
+        },
+        "Snack": {
+            "Audio": "nom.mp3",
+            "Volume": 0.2
+        }
     },
     "Styles": {
         ".corgi|width": "150px",
@@ -59,6 +68,7 @@ Example:
 - Image - Image file name (preferred: png for static, gif for animated)
 - Time - Image duration (also used for timing in case of animated files)
 - Audio - Audio file name (preferred: mp3)
+- Volume - Audio volume level 0-1 (Accepts decimal values)
 
 ***List of styles***
 - ".corgi|width" - Width of widest image
