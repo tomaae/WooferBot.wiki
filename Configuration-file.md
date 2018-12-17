@@ -238,25 +238,25 @@ CSS classes for front-end. Used to change colors, borders, shadows and size of U
 ```
 {
     "Styles": {
-        ".alertbox|background-color": "#fef7ed",
-        ".alertbox|border-color": "#ffba70",
-        ".alertbox|border-width": "4px",
-        ".alertbox|border-radius": "4px",
-        ".alertbox|font-size": "22px",
-        ".alertbox|font-weight": "900",
-        ".alertbox|color": "#b16a16",
-        ".alertbox|font-family": "Fira Sans",
+        ".message|background-color": "#fef7ed",
+        ".message|border-color": "#ffba70",
+        ".message|border-width": "4px",
+        ".message|border-radius": "4px",
+        ".message|font-size": "22px",
+        ".message|font-weight": "900",
+        ".message|color": "#b16a16",
+        ".message|font-family": "Fira Sans",
         ".user|color": "#ffba70",
         ".user|font-size": "24px",
         ".user|letter-spacing": "3px",
-        ".avatar|border-color": "#ffba70",
-        ".avatar|border-width": "2px",
-        ".avatar|border-radius": "7px",
+        ".image|border-color": "#ffba70",
+        ".image|border-width": "2px",
+        ".image|border-radius": "7px",
         ".user|text-shadow": "",
-        ".alertboxhelper|border-right-color": "#ffba70",
-        ".alertboxhelper|border-width": "23px 23px 0 0",
-        ".alertboxhelper:after|border-right-color": "#fff",
-        ".alertboxhelper:after|border-width": "29px 29px 0 0"
+        ".messagehelper|border-right-color": "#ffba70",
+        ".messagehelper|border-width": "23px 23px 0 0",
+        ".messagehelper:after|border-right-color": "#fff",
+        ".messagehelper:after|border-width": "29px 29px 0 0"
     }
 }
 ```
