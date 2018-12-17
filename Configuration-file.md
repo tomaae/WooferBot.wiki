@@ -1,6 +1,16 @@
+# Table of contents
+1. [Login information](https://github.com/tomaae/WooferBot/wiki/Configuration-file#login-information)
+2. [Various parameters](https://github.com/tomaae/WooferBot/wiki/Configuration-file#various-parameters)
+3. [Parser customization](https://github.com/tomaae/WooferBot/wiki/Configuration-file#parser-customization)
+4. [Customize notifications and commands](https://github.com/tomaae/WooferBot/wiki/Configuration-file#customize-notifications-and-commands)
+5. [Customize user activities](https://github.com/tomaae/WooferBot/wiki/Configuration-file#customize-user-activities)
+6. [Enabling/Disabling notifications and commands](https://github.com/tomaae/WooferBot/wiki/Configuration-file#enablingdisabling-notifications-and-commands)
+7. [Configuring custom timers/scheduled messages](https://github.com/tomaae/WooferBot/wiki/Configuration-file#configuring-custom-timersscheduled-messages)
+8. [Configuring custom commands](https://github.com/tomaae/WooferBot/wiki/Configuration-file#configuring-custom-commands)
+9. [Customize front-end - CSS Styles](https://github.com/tomaae/WooferBot/wiki/Configuration-file#customize-front-end---css-styles)
 
 
-### Login information
+# Login information
 Login information for your twitch.tv account. These parameters are **mandatory** for bot to work.
 
 ```
@@ -15,7 +25,7 @@ lower case channel name
 **TwitchOAUTH**
 How to obtain a Twitch OAUTH: www.twitchapps.com/tmi/
 
-### Various parameters
+# Various parameters
 Various configurable parameters.
 
 ```
@@ -38,7 +48,7 @@ Syntax:
 "Bots": ["mybot1", "mybot2"]
 ```
 
-### Parser customization
+# Parser customization
 This section is used to customize notifications which relies on chat parser.
 
 ```
@@ -54,7 +64,7 @@ These messages are send as DM only to broadcaster.
 **FollowMessage**
 New follower notification is parsed from chat. If your chatbot replies with different text, modify the parameter as needed.
 
-### Customize notifications and commands
+# Customize notifications and commands
 "Messages" are used to customize replies to default notifications and commands.
 It is possible to define multiple replies for each message and have bot pick one on random.
 
@@ -104,7 +114,7 @@ One of the options will be picked for a particular block.
 - `{months}` - Number of months (Used in resub)
 - `{activity}` - Activity (Used in shoutout for stream category)
 
-### User activities customization
+# Customize user activities
 "Activities" are used for shoutout command to append customized stream category text.
 Same as with "Messages", multiple reply lines and inline randomizer can be used.
 Blank space at the beginning of activity test is **required**.
@@ -139,7 +149,7 @@ Blank space at the beginning of activity test is **required**.
 - Talk Shows & Podcasts
 - ASMR
 
-### Enabling/Disabling notifications and commands
+# Enabling/Disabling notifications and commands
 Allows to disable selective notifications and commands.
 By default, all notifications and commands are enabled.
 
@@ -170,7 +180,7 @@ By default, all notifications and commands are enabled.
 - lurk
 - shoutout
 
-### Configuring custom Timers/Scheduled Messages
+# Configuring custom timers/scheduled messages
 Allows to schedule a message to appear every X number of minutes.
 
 *Example:*
@@ -197,7 +207,7 @@ Allows to schedule a message to appear every X number of minutes.
 - Message - Message shown on screen
 - LastShown - Internal parameter, do not modify
 
-### Configuring custom commands
+# Configuring custom commands
 You an create simple custom replies using "Commands".
 
 *Example:*
@@ -222,7 +232,7 @@ You an create simple custom replies using "Commands".
   - "broadcasted" - Only broadcaster can use the commands
 - Enabled - (0/1)
 
-### Front-end customization - CSS Styles
+# Front-end customization - CSS Styles
 CSS classes for front-end. Used to change colors, borders, shadows and size of UI.
 
 ```
