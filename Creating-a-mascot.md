@@ -43,6 +43,8 @@ Example:
 - Happy
 - Snack
 
+*It is recommended to follow list of activities for easier mascot setup.* You can also create additional activities with custom names.
+
 ***List of parameters***
 - Image - Image file name (preferred: png for static, gif for animated)
 - Audio - Audio file name associated to activity (preferred: mp3)
