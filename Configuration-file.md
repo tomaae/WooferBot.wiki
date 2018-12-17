@@ -1,13 +1,14 @@
 # Table of contents
-1. [Login information](https://github.com/tomaae/WooferBot/wiki/Configuration-file#login-information)
-2. [Various parameters](https://github.com/tomaae/WooferBot/wiki/Configuration-file#various-parameters)
-3. [Parser customization](https://github.com/tomaae/WooferBot/wiki/Configuration-file#parser-customization)
-4. [Customize notifications and commands](https://github.com/tomaae/WooferBot/wiki/Configuration-file#customize-notifications-and-commands)
-5. [Customize user activities](https://github.com/tomaae/WooferBot/wiki/Configuration-file#customize-user-activities)
-6. [Enabling/Disabling notifications and commands](https://github.com/tomaae/WooferBot/wiki/Configuration-file#enablingdisabling-notifications-and-commands)
-7. [Configuring custom timers/scheduled messages](https://github.com/tomaae/WooferBot/wiki/Configuration-file#configuring-custom-timersscheduled-messages)
-8. [Configuring custom commands](https://github.com/tomaae/WooferBot/wiki/Configuration-file#configuring-custom-commands)
-9. [Customize front-end - CSS Styles](https://github.com/tomaae/WooferBot/wiki/Configuration-file#front-end-customization---css-styles)
+- [Login information](https://github.com/tomaae/WooferBot/wiki/Configuration-file#login-information)
+- [Various parameters](https://github.com/tomaae/WooferBot/wiki/Configuration-file#various-parameters)
+- [Parser customization](https://github.com/tomaae/WooferBot/wiki/Configuration-file#parser-customization)
+- [Customize notifications and commands](https://github.com/tomaae/WooferBot/wiki/Configuration-file#customize-notifications-and-commands)
+- [Customize user activities](https://github.com/tomaae/WooferBot/wiki/Configuration-file#customize-user-activities)
+- [Enabling/Disabling notifications and commands](https://github.com/tomaae/WooferBot/wiki/Configuration-file#enablingdisabling-notifications-and-commands)
+- [Mapping mascot actions to notifications and commands](https://github.com/tomaae/WooferBot/wiki/Configuration-file#mapping-mascot-actions-to-notifications-and-commands)
+- [Configuring custom timers/scheduled messages](https://github.com/tomaae/WooferBot/wiki/Configuration-file#configuring-custom-timersscheduled-messages)
+- [Configuring custom commands](https://github.com/tomaae/WooferBot/wiki/Configuration-file#configuring-custom-commands)
+- [Customize front-end - CSS Styles](https://github.com/tomaae/WooferBot/wiki/Configuration-file#front-end-customization---css-styles)
 
 
 # Login information
