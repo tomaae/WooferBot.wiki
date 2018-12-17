@@ -180,6 +180,40 @@ By default, all notifications and commands are enabled.
 - lurk
 - shoutout
 
+# Mapping mascot actions to notifications and commands
+ActionMapping allows you to map available mascot actions to notification and commands (including custom commands).
+All notification and commands will use DEFAULT mapping unless new mapping is created for them.
+*It is not recommended to remove DEFAULT mapping*
+
+```
+    "ActionMapping": {
+        "DEFAULT": {
+            "Image": "Wave",
+            "Audio": "Wave"
+        },
+        "!hello": {
+            "Image": "Happy",
+            "Audio": "Happy"
+        }
+    }
+}
+```
+
+**List of predefined notification and commands**
+- new_chatter
+- greet
+- follow
+- raid
+- host
+- autohost
+- sub
+- resub
+- subgift
+- anonsubgift
+- bits
+- lurk
+- shoutout
+
 # Configuring custom timers/scheduled messages
 Allows to schedule a message to appear every X number of minutes.
 
@@ -242,6 +276,7 @@ CSS classes for front-end. Used to change colors, borders, shadows and size of U
         ".message|border-color": "#ffba70",
         ".message|border-width": "4px",
         ".message|border-radius": "4px",
+        ".message|box-shadow": "-1px -1px 0 #fff, 1px -1px 0 #fff, -1px 1px 0 #fff, 1px 1px 0 #fff",
         ".message|font-size": "22px",
         ".message|font-weight": "900",
         ".message|color": "#b16a16",
@@ -249,14 +284,15 @@ CSS classes for front-end. Used to change colors, borders, shadows and size of U
         ".user|color": "#ffba70",
         ".user|font-size": "24px",
         ".user|letter-spacing": "3px",
+        ".user|text-shadow": "-1px -1px 0 #b16a16, 1px -1px 0 #b16a16, -1px 0 0 #b16a16, 1px 0 0 #b16a16, -1px 1px 0 #b16a16,0 -1px 0 #b16a16, 0 1px 0 #b16a16, 1px 1px 0 #b16a16, 3px 3px 3px #ffba70",
+        ".message div:first-child|border-right-color": "#ffba70",
+        ".message div:first-child|border-width": "23px 23px 0 0",
+        ".message:after|border-right-color": "#fff",
+        ".message:after|border-width": "29px 29px 0 0",
         ".image|border-color": "#ffba70",
         ".image|border-width": "2px",
         ".image|border-radius": "7px",
-        ".user|text-shadow": "",
-        ".messagehelper|border-right-color": "#ffba70",
-        ".messagehelper|border-width": "23px 23px 0 0",
-        ".messagehelper:after|border-right-color": "#fff",
-        ".messagehelper:after|border-width": "29px 29px 0 0"
+        ".image|box-shadow": "-1px -1px 0 #fff, 1px -1px 0 #fff, -1px 1px 0 #fff, 1px 1px 0 #fff"
     }
 }
 ```
