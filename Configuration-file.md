@@ -1,5 +1,8 @@
 
-### Login
+
+### Login information
+Login information for your twitch.tv account. These parameters are **mandatory** for bot to work.
+
 ```
 {
     "TwitchChannel": "",
@@ -13,6 +16,8 @@ lower case channel name
 How to obtain a Twitch OAUTH: www.twitchapps.com/tmi/
 
 ### Parser customization
+This section is used to customize notifications which relies on chat parser.
+
 ```
 {
     "HostMessage": "is now hosting you.",
@@ -27,6 +32,8 @@ These messages are send as DM only to broadcaster.
 New follower notification is parsed from chat. If your chatbot replies with different text, modify the parameter as needed.
 
 ### Parameters
+Various configurable parameters.
+
 ```
 {
     "CurrectMascot": "tabby",
@@ -48,6 +55,8 @@ Syntax:
 ```
 
 ### Styles
+CSS classes for front-end. Used to change colors, borders, shadows and size of UI.
+
 ```
 {
     "Styles": {
@@ -76,9 +85,11 @@ Syntax:
     }
 }
 ```
-CSS classes for front-end
 
 ### Messages
+"Messages" are used to customize replies to default notifications and commands.
+It is possible to define multiple replies for each message and have bot pick one on random.
+
 *Example:*
 ```
 {
@@ -126,6 +137,10 @@ One of the options will be picked for a particular block.
 - `{activity}` - Activity (Used in shoutout for stream category)
 
 ### Activities
+"Activities" are used for shoutout command to append customized stream category text.
+Same as with "Messages", multiple reply lines and inline randomizer can be used.
+Blank space at the beginning of activity test is **required**.
+
 *Example:*
 ```
 {
@@ -136,8 +151,9 @@ One of the options will be picked for a particular block.
     }
 }
 ```
-Used in shoutout for stream category. Multiple lines can be used, same as with messages.
-Blank space at the beginning is mandatory.
+
+**List of substitutes**
+- {activity} - Game name or stream category
 
 **List of activities**
 - Game
@@ -156,6 +172,9 @@ Blank space at the beginning is mandatory.
 - ASMR
 
 ### Enabling/Disabling
+Allows to disable selective notifications and commands.
+By default, all notifications and commands are enabled.
+
 *Example:*
 ```
 {
@@ -184,6 +203,8 @@ Blank space at the beginning is mandatory.
 - shoutout
 
 ### Custom Timers/Scheduled Messages
+Allows to schedule a message to appear every X number of minutes.
+
 *Example:*
 ```
 {
@@ -201,22 +222,34 @@ Blank space at the beginning is mandatory.
 ```
 
 **List of parameters**
-- Name: Name of the Timer (Not shown on stream)
-- Timer: Timer in minutes
-- Enabled: (0/1)
-- Image: Optional image (has to be places into "images" directory)
-- Message: Message shows on screen
-- LastShown: Internal parameter, do not modify
+- Name - Name of the Timer (Not shown on stream)
+- Timer - Timer in minutes
+- Enabled - (0/1)
+- Image - Optional image (has to be places into "images" directory)
+- Message - Message shown on screen
+- LastShown - Internal parameter, do not modify
 
 ### Custom commands
+You an create simple custom replies using "Commands".
+
 *Example:*
 ```
 {
     "Commands": {
         "!hello": {
-            "Message": "[Hello;Hi;Hey;Hewwo;Ello] {sender} :3"
+            "Message": "[Hello;Hi;Hey;Hewwo;Ello] {sender} :3",
+            "Image"  : "",
+            "Enabled": 1,
+            "Access" : ""
         }
     }
 }
 ```
-Simple custom commands
+**List of parameters**
+- Message - Message shown on screen
+- Image - Optional image (has to be places into "images" directory)
+- Access
+  - "" - Everyone can use the command if left empty
+  - "mod" - Only mods or broadcaster can use the commands
+  - "broadcasted" - Only broadcaster can use the commands
+- Enabled - (0/1)
