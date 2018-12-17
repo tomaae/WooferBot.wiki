@@ -49,9 +49,9 @@ Example:
         }
     },
     "Styles": {
-        ".corgi|width": "150px",
-        ".alertbox|bottom": "95px",
-        ".alertbox|left": "160px"
+        ".mascot|width": "150px",
+        ".message|bottom": "95px",
+        ".message|left": "160px"
     }
 }
 ```
