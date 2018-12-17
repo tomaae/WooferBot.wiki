@@ -7,7 +7,7 @@
 6. [Enabling/Disabling notifications and commands](https://github.com/tomaae/WooferBot/wiki/Configuration-file#enablingdisabling-notifications-and-commands)
 7. [Configuring custom timers/scheduled messages](https://github.com/tomaae/WooferBot/wiki/Configuration-file#configuring-custom-timersscheduled-messages)
 8. [Configuring custom commands](https://github.com/tomaae/WooferBot/wiki/Configuration-file#configuring-custom-commands)
-9. [Customize front-end - CSS Styles](https://github.com/tomaae/WooferBot/wiki/Configuration-file#customize-front-end---css-styles)
+9. [Customize front-end - CSS Styles](https://github.com/tomaae/WooferBot/wiki/Configuration-file#front-end-customization---css-styles)
 
 
 # Login information
