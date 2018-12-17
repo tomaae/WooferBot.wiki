@@ -1,4 +1,3 @@
-# WooferBot
 WooferBot is fully customizable interactive mascot designed to be used as Browser Source within broadcasting software.
 
 All interactions are done on screen, bot does not write anything in chat.
