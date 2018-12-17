@@ -17,7 +17,7 @@ Mascot configuration file is used to map global names to custom images and confi
 Example:
 ```
 {
-    "Images": {
+    "mascotImages": {
         "Idle": {
             "Image": "idle.png"
         },
@@ -34,7 +34,7 @@ Example:
             "Time": 7
         }
     },
-    "Audio": {
+    "mascotAudio": {
         "Wave": {
             "Audio": "hi.mp3",
             "Volume": 0.2
@@ -48,7 +48,7 @@ Example:
             "Volume": 0.2
         }
     },
-    "Styles": {
+    "mascotStyles": {
         ".mascot|width": "150px",
         ".message|bottom": "95px",
         ".message|left": "160px"
