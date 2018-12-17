@@ -238,9 +238,6 @@ CSS classes for front-end. Used to change colors, borders, shadows and size of U
 ```
 {
     "Styles": {
-        ".corgi|width": "150px",
-        ".alertbox|bottom": "95px",
-        ".alertbox|left": "160px",
         ".alertbox|background-color": "#fef7ed",
         ".alertbox|border-color": "#ffba70",
         ".alertbox|border-width": "4px",
