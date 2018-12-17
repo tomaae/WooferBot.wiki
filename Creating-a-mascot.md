@@ -37,6 +37,7 @@ Example:
     }
 }
 ```
+
 ***List of activities***
 - Idle
 - Wave
