@@ -15,23 +15,7 @@ lower case channel name
 **TwitchOAUTH**
 How to obtain a Twitch OAUTH: www.twitchapps.com/tmi/
 
-### Parser customization
-This section is used to customize notifications which relies on chat parser.
-
-```
-{
-    "HostMessage": "is now hosting you.",
-    "AutohostMessage": "is auto hosting you",
-    "FollowMessage": "Thank you for the follow!"
-}
-```
-Modify **HostMessage** and **AutohostMessage** as needed for different language.
-These messages are send as DM only to broadcaster.
-
-**FollowMessage**
-New follower notification is parsed from chat. If your chatbot replies with different text, modify the parameter as needed.
-
-### Parameters
+### Various parameters
 Various configurable parameters.
 
 ```
@@ -54,39 +38,23 @@ Syntax:
 "Bots": ["mybot1", "mybot2"]
 ```
 
-### Styles
-CSS classes for front-end. Used to change colors, borders, shadows and size of UI.
+### Parser customization
+This section is used to customize notifications which relies on chat parser.
 
 ```
 {
-    "Styles": {
-        ".corgi|width": "150px",
-        ".alertbox|bottom": "95px",
-        ".alertbox|left": "160px",
-        ".alertbox|background-color": "#fef7ed",
-        ".alertbox|border-color": "#ffba70",
-        ".alertbox|border-width": "4px",
-        ".alertbox|border-radius": "4px",
-        ".alertbox|font-size": "22px",
-        ".alertbox|font-weight": "900",
-        ".alertbox|color": "#b16a16",
-        ".alertbox|font-family": "Fira Sans",
-        ".user|color": "#ffba70",
-        ".user|font-size": "24px",
-        ".user|letter-spacing": "3px",
-        ".avatar|border-color": "#ffba70",
-        ".avatar|border-width": "2px",
-        ".avatar|border-radius": "7px",
-        ".user|text-shadow": "",
-        ".alertboxhelper|border-right-color": "#ffba70",
-        ".alertboxhelper|border-width": "23px 23px 0 0",
-        ".alertboxhelper:after|border-right-color": "#fff",
-        ".alertboxhelper:after|border-width": "29px 29px 0 0"
-    }
+    "HostMessage": "is now hosting you.",
+    "AutohostMessage": "is auto hosting you",
+    "FollowMessage": "Thank you for the follow!"
 }
 ```
+Modify **HostMessage** and **AutohostMessage** as needed for different language.
+These messages are send as DM only to broadcaster.
 
-### Messages
+**FollowMessage**
+New follower notification is parsed from chat. If your chatbot replies with different text, modify the parameter as needed.
+
+### Customize notifications and commands
 "Messages" are used to customize replies to default notifications and commands.
 It is possible to define multiple replies for each message and have bot pick one on random.
 
@@ -136,7 +104,7 @@ One of the options will be picked for a particular block.
 - `{months}` - Number of months (Used in resub)
 - `{activity}` - Activity (Used in shoutout for stream category)
 
-### Activities
+### User activities customization
 "Activities" are used for shoutout command to append customized stream category text.
 Same as with "Messages", multiple reply lines and inline randomizer can be used.
 Blank space at the beginning of activity test is **required**.
@@ -171,7 +139,7 @@ Blank space at the beginning of activity test is **required**.
 - Talk Shows & Podcasts
 - ASMR
 
-### Enabling/Disabling
+### Enabling/Disabling notifications and commands
 Allows to disable selective notifications and commands.
 By default, all notifications and commands are enabled.
 
@@ -202,7 +170,7 @@ By default, all notifications and commands are enabled.
 - lurk
 - shoutout
 
-### Custom Timers/Scheduled Messages
+### Configuring custom Timers/Scheduled Messages
 Allows to schedule a message to appear every X number of minutes.
 
 *Example:*
@@ -229,7 +197,7 @@ Allows to schedule a message to appear every X number of minutes.
 - Message - Message shown on screen
 - LastShown - Internal parameter, do not modify
 
-### Custom commands
+### Configuring custom commands
 You an create simple custom replies using "Commands".
 
 *Example:*
@@ -253,3 +221,35 @@ You an create simple custom replies using "Commands".
   - "mod" - Only mods or broadcaster can use the commands
   - "broadcasted" - Only broadcaster can use the commands
 - Enabled - (0/1)
+
+### Front-end customization - CSS Styles
+CSS classes for front-end. Used to change colors, borders, shadows and size of UI.
+
+```
+{
+    "Styles": {
+        ".corgi|width": "150px",
+        ".alertbox|bottom": "95px",
+        ".alertbox|left": "160px",
+        ".alertbox|background-color": "#fef7ed",
+        ".alertbox|border-color": "#ffba70",
+        ".alertbox|border-width": "4px",
+        ".alertbox|border-radius": "4px",
+        ".alertbox|font-size": "22px",
+        ".alertbox|font-weight": "900",
+        ".alertbox|color": "#b16a16",
+        ".alertbox|font-family": "Fira Sans",
+        ".user|color": "#ffba70",
+        ".user|font-size": "24px",
+        ".user|letter-spacing": "3px",
+        ".avatar|border-color": "#ffba70",
+        ".avatar|border-width": "2px",
+        ".avatar|border-radius": "7px",
+        ".user|text-shadow": "",
+        ".alertboxhelper|border-right-color": "#ffba70",
+        ".alertboxhelper|border-width": "23px 23px 0 0",
+        ".alertboxhelper:after|border-right-color": "#fff",
+        ".alertboxhelper:after|border-width": "29px 29px 0 0"
+    }
+}
+```
