@@ -21,7 +21,7 @@ Login information for your twitch.tv account. These parameters are **mandatory**
 }
 ```
 **TwitchChannel**
-lower case channel name
+Channel name
 
 **TwitchOAUTH**
 How to obtain a Twitch OAUTH: www.twitchapps.com/tmi/
@@ -297,3 +297,9 @@ CSS classes for front-end. Used to change colors, borders, shadows and size of U
     }
 }
 ```
+
+**List of classes**
+- message - Message bubble
+- message div:first-child - Message bubble arrow
+- .message:after - Stroke around message bubble arrow (Continuation of ".message|box-shadow")
+- image - Optional image in message bubble
