@@ -8,7 +8,7 @@
 - [Mapping mascot actions to notifications and commands](https://github.com/tomaae/WooferBot/wiki/Configuration-file#mapping-mascot-actions-to-notifications-and-commands)
 - [Configuring custom timers/scheduled messages](https://github.com/tomaae/WooferBot/wiki/Configuration-file#configuring-custom-timersscheduled-messages)
 - [Configuring custom commands](https://github.com/tomaae/WooferBot/wiki/Configuration-file#configuring-custom-commands)
-- [Customize front-end - CSS Styles](https://github.com/tomaae/WooferBot/wiki/Configuration-file#front-end-customization---css-styles)
+- [Customize front-end](https://github.com/tomaae/WooferBot/wiki/Configuration-file#customize-front-end)
 
 
 # Login information
@@ -267,39 +267,27 @@ You an create simple custom replies using "Commands".
   - "broadcasted" - Only broadcaster can use the commands
 - Enabled - (0/1)
 
-# Front-end customization - CSS Styles
-CSS classes for front-end. Used to change colors, borders, shadows and size of UI.
+# Front-end customization
+You can use styles to customize front-end.
 
 ```
 {
     "Styles": {
-        ".message|background-color": "#fef7ed",
-        ".message|border-color": "#ffba70",
-        ".message|border-width": "4px",
-        ".message|border-radius": "4px",
-        ".message|box-shadow": "-1px -1px 0 #fff, 1px -1px 0 #fff, -1px 1px 0 #fff, 1px 1px 0 #fff",
-        ".message|font-size": "22px",
-        ".message|font-weight": "900",
-        ".message|color": "#b16a16",
-        ".message|font-family": "Fira Sans",
-        ".user|color": "#ffba70",
-        ".user|font-size": "24px",
-        ".user|letter-spacing": "3px",
-        ".user|text-shadow": "-1px -1px 0 #b16a16, 1px -1px 0 #b16a16, -1px 0 0 #b16a16, 1px 0 0 #b16a16, -1px 1px 0 #b16a16,0 -1px 0 #b16a16, 0 1px 0 #b16a16, 1px 1px 0 #b16a16, 3px 3px 3px #ffba70",
-        ".message div:first-child|border-right-color": "#ffba70",
-        ".message div:first-child|border-width": "23px 23px 0 0",
-        ".message:after|border-right-color": "#fff",
-        ".message:after|border-width": "29px 29px 0 0",
-        ".image|border-color": "#ffba70",
-        ".image|border-width": "2px",
-        ".image|border-radius": "7px",
-        ".image|box-shadow": "-1px -1px 0 #fff, 1px -1px 0 #fff, -1px 1px 0 #fff, 1px 1px 0 #fff"
+        "background-color": "#fef7ed",
+        "border-color": "#ffba70",
+        "border-width": 4,
+        "border-radius": 4,
+        "border-stroke-color": "#ffffff",
+        "text-font-family": "Fira Sans",
+        "text-size": 22,
+        "text-weight": 900,
+        "text-color": "#ffba70",
+        "highlight-text-size": 24,
+        "highlight-text-letter-spacing": 3,
+        "highlight-text-color": "#ffba70",
+        "highlight-text-stroke-color": "#b16a16",
+        "highlight-text-shadow-color": "#ffba70",
+        "highlight-text-shadow-offset": 3
     }
 }
 ```
-
-**List of classes**
-- message - Message bubble
-- message div:first-child - Message bubble arrow
-- .message:after - Stroke around message bubble arrow (Continuation of ".message|box-shadow")
-- image - Optional image in message bubble
