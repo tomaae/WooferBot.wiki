@@ -23,14 +23,17 @@ Example:
         },
         "Wave": {
             "Image": "wave.png",
+            "Mouth-height: 95,
             "Time": 5
         },
         "Happy": {
             "Image": "happy.png",
+            "Mouth-height: 95,
             "Time": 7
         },
         "Snack": {
             "Image": "snack.png",
+            "Mouth-height": 95,
             "Time": 7
         }
     },
@@ -48,10 +51,8 @@ Example:
             "Volume": 0.2
         }
     },
-    "mascotStyles": {
-        ".mascot|width": "150px",
-        ".message|bottom": "95px",
-        ".message|left": "160px"
+    "Styles": {
+        "mascot-max-width": 150,
     }
 }
 ```
@@ -66,11 +67,10 @@ Example:
 
 ***List of parameters***
 - Image - Image file name (preferred: png for static, gif for animated)
+- Mouth-height - Height of mascot's mouth in this image. Message bubble arrow will be set to this height.
 - Time - Image duration (also used for timing in case of animated files)
 - Audio - Audio file name (preferred: mp3)
 - Volume - Audio volume level 0-1 (Accepts decimal values)
 
 ***List of styles***
-- ".corgi|width" - Width of widest image
-- ".alertbox|bottom" - Message box position from the bottom
-- ".alertbox|left" - Message box position from the left (recommended: ".corgi|width" + 10px)
+- mascot-max-width - Width of widest image
