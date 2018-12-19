@@ -267,7 +267,7 @@ You an create simple custom replies using "Commands".
   - "broadcasted" - Only broadcaster can use the commands
 - Enabled - (0/1)
 
-# Front-end customization
+# Customize front-end
 You can use styles to customize front-end.
 
 ```
