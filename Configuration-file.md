@@ -273,21 +273,21 @@ You can use styles to customize front-end.
 ```
 {
     "Styles": {
-        "background-color": "#fef7ed",
-        "border-color": "#ffba70",
-        "border-width": 4,
-        "border-radius": 4,
-        "border-stroke-color": "#ffffff",
-        "text-font-family": "Fira Sans",
-        "text-size": 22,
-        "text-weight": 900,
-        "text-color": "#ffba70",
-        "highlight-text-size": 24,
-        "highlight-text-letter-spacing": 3,
-        "highlight-text-color": "#ffba70",
-        "highlight-text-stroke-color": "#b16a16",
-        "highlight-text-shadow-color": "#ffba70",
-        "highlight-text-shadow-offset": 3
+        "BackgroundColor": "#fef7ed",
+        "BorderColor": "#ffba70",
+        "BorderWidth": 4,
+        "BorderRadius": 4,
+        "BorderStrokeColor": "#ffffff",
+        "TextFontFamily": "Fira Sans",
+        "TextSize": 22,
+        "TextWeight": 900,
+        "TextColor": "#ffba70",
+        "HighlightTextSize": 24,
+        "HighlightTextSpacing": 3,
+        "HighlightTextColor": "#ffba70",
+        "HighlightTextStrokeColor": "#b16a16",
+        "HighlightTextShadowColor": "#ffba70",
+        "HighlightTextShadowOffset": 3
     }
 }
 ```
