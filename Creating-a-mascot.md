@@ -51,7 +51,7 @@ Example:
             "Volume": 0.2
         }
     },
-    "styles": {
+    "mascotStyles": {
         "MascotMaxWidth": 150,
     }
 }
