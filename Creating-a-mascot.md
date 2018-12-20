@@ -23,17 +23,17 @@ Example:
         },
         "Wave": {
             "Image": "wave.png",
-            "MouthHeight: 95,
+            "MouthHeight": 95,
             "Time": 5
         },
         "Happy": {
             "Image": "happy.png",
-            "MouthHeight: 95,
+            "MouthHeight": 95,
             "Time": 7
         },
         "Snack": {
             "Image": "snack.png",
-            "MouthHeight: 95,
+            "MouthHeight": 95,
             "Time": 7
         }
     },
