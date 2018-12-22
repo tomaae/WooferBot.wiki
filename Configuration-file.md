@@ -5,7 +5,7 @@
 - [Customize notifications and commands](https://github.com/tomaae/WooferBot/wiki/Configuration-file#customize-notifications-and-commands)
 - [Customize user activities](https://github.com/tomaae/WooferBot/wiki/Configuration-file#customize-user-activities)
 - [Enabling/Disabling notifications and commands](https://github.com/tomaae/WooferBot/wiki/Configuration-file#enablingdisabling-notifications-and-commands)
-- [Mapping mascot actions to notifications and commands](https://github.com/tomaae/WooferBot/wiki/Configuration-file#mapping-mascot-actions-to-notifications-and-commands)
+- [Mapping mascot poses to notifications and commands](https://github.com/tomaae/WooferBot/wiki/Configuration-file#mapping-mascot-poses-to-notifications-and-commands)
 - [Configuring custom timers/scheduled messages](https://github.com/tomaae/WooferBot/wiki/Configuration-file#configuring-custom-timersscheduled-messages)
 - [Configuring custom commands](https://github.com/tomaae/WooferBot/wiki/Configuration-file#configuring-custom-commands)
 - [Customize front-end](https://github.com/tomaae/WooferBot/wiki/Configuration-file#customize-front-end)
@@ -181,13 +181,13 @@ By default, all notifications and commands are enabled.
 - lurk
 - shoutout
 
-# Mapping mascot actions to notifications and commands
-ActionMapping allows you to map available mascot actions to notification and commands (including custom commands).
-All notification and commands will use DEFAULT mapping unless new mapping is created for them.
+# Mapping mascot poses to notifications and commands
+ActionMapping allows you to map available mascot poses to notification and commands (including custom commands).
+All notification and commands will use DEFAULT mapping unless a mapping is created for them.
 *It is not recommended to remove DEFAULT mapping*
 
 ```
-    "ActionMapping": {
+    "PoseMapping": {
         "DEFAULT": {
             "Image": "Wave",
             "Audio": "Wave"
