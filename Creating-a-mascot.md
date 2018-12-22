@@ -14,6 +14,10 @@
 # Configure mascot
 Mascot configuration file is used to map mascot pose names to custom images and their parameters.
 
+**Configuration file is case sensitive. Changing parameter case will break them. Change only values or pose names.**
+
+**JSON format requires comma to be present after every parameter within a block, except at the end (before closing curly brackets).**
+
 Example:
 ```
 {
@@ -23,7 +27,7 @@ Example:
         },
         "Wave": {
             "Image": "wave.png",
-            "MouthHeight": 95,
+            "MouthHeight": 87,
             "Time": 5
         },
         "Happy": {
@@ -33,7 +37,7 @@ Example:
         },
         "Snack": {
             "Image": "snack.png",
-            "MouthHeight": 95,
+            "MouthHeight": 90,
             "Time": 7
         }
     },
@@ -52,18 +56,11 @@ Example:
         }
     },
     "mascotStyles": {
-        "MascotMaxWidth": 150,
+        "MascotMaxWidth": 150
     }
 }
 ```
-
-***List of recommended poses***
-- Idle
-- Wave
-- Happy
-- Snack
-
-Pose naming rules and recommendations:
+***Pose naming rules and recommendations***
 - Definition of "Idle" pose is mandatory
 - Definition of "Wave" pose and audio is recommended (used as default)
 - First letter of a pose name have to be capitalized
@@ -71,10 +68,18 @@ Pose naming rules and recommendations:
 - You can also create additional poses with custom names
 - Custom Images and Audio pose names do not have to match
 
-***List of parameters***
+***List of recommended poses***
+- Idle
+- Wave
+- Happy
+- Snack
+
+***List of image parameters***
 - Image - Image file name (preferred: png for static, gif for animated)
 - MouthHeight - Height of mascot's mouth in this image. Message bubble arrow will be set to this height.
 - Time - Image duration (also used for timing in case of animated files)
+
+***List of audio parameters***
 - Audio - Audio file name (preferred: mp3)
 - Volume - Audio volume level 0-1 (Accepts decimal values)
 
