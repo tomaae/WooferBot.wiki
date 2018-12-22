@@ -95,18 +95,18 @@ You can use inline randomizer as follows (Multiple inline randomizers can be use
 One of the options will be picked for a particular block.
 
 **List of messages**
-- woofer_new_chatter
-- woofer_follow
-- woofer_sub
-- woofer_resub
-- woofer_giftsub
-- woofer_bits
-- woofer_raid
-- woofer_host
-- woofer_greet
-- woofer_lurk
-- woofer_unlurk
-- woofer_shoutout
+- new_chatter
+- follow
+- sub
+- resub
+- giftsub
+- bits
+- raid
+- host
+- greet
+- lurk
+- unlurk
+- shoutout
 
 **List of substitutes**
 - `{sender}` - Message sender / Notification initiator
