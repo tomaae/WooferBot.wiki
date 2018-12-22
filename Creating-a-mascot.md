@@ -12,7 +12,7 @@
 ```
 
 # Configure mascot
-Mascot configuration file is used to map global names to custom images and configure their appearance time.
+Mascot configuration file is used to map mascot pose names to custom images and their parameters.
 
 Example:
 ```
@@ -57,13 +57,19 @@ Example:
 }
 ```
 
-***List of activities***
+***List of recommended poses***
 - Idle
 - Wave
 - Happy
 - Snack
 
-*It is recommended to follow list of activities for easier mascot setup. You can also create additional activities with custom names (Custom Images and Audio activity names does not have to match).*
+Pose naming rules and recommendations:
+- Definition of "Idle" pose is mandatory
+- Definition of "Wave" pose and audio is recommended (used as default)
+- First letter of a pose name have to be capitalized
+- It is recommended to follow list of pose name for easier mascot setup
+- You can also create additional poses with custom names
+- Custom Images and Audio pose names do not have to match
 
 ***List of parameters***
 - Image - Image file name (preferred: png for static, gif for animated)
@@ -73,4 +79,4 @@ Example:
 - Volume - Audio volume level 0-1 (Accepts decimal values)
 
 ***List of styles***
-- MascotMaxWidth - Width of widest image
+- MascotMaxWidth - Width of widest pose image
