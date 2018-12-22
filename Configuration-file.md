@@ -182,9 +182,8 @@ By default, all notifications and commands are enabled.
 - shoutout
 
 # Mapping mascot poses to notifications and commands
-ActionMapping allows you to map available mascot poses to notification and commands (including custom commands).
+PoseMapping allows you to map available mascot poses to notification and commands (including custom commands).
 All notification and commands will use DEFAULT mapping unless a mapping is created for them.
-*It is not recommended to remove DEFAULT mapping*
 
 ```
     "PoseMapping": {
@@ -291,3 +290,9 @@ You can use styles to customize front-end.
     }
 }
 ```
+
+- "BorderRadius" - Border edge roundness (specify 0 for sharp borders)
+- "BorderStrokeColor" - 1 pixel stroke around the border, recommended due to changing colors on stream (enter empty value "" to disable border stroke) 
+- "TextWeight" - Text boldness 100 - 900 (in increments by 100). Text "normal", "bold", "bolder" and "lighter" can also be used
+- "HighlightTextSpacing" - Specify 0 to disable text spacing
+- "HighlightTextStrokeColor", "HighlightTextShadowColor", "HighlightTextShadowOffset" - all 3 parameters have to be specified. "HighlightTextShadowOffset" can be set to 0 to disable shadow.
