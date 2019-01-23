@@ -24,7 +24,8 @@ Login information for your twitch.tv account. These parameters are **mandatory**
 Channel name
 
 **TwitchOAUTH**
-How to obtain a Twitch OAUTH: www.twitchapps.com/tmi/
+How to obtain a Twitch OAUTH: www.twitchapps.com/tmi/  
+_Never share your Twitch OAUTH with anyone. If someone seen your OAUTH, generate new one as soon as possible._
 
 # Various parameters
 Various configurable parameters.
@@ -47,6 +48,10 @@ Various configurable parameters.
 Syntax:
 ```
 "Bots": ["mybot1", "mybot2"]
+```
+Common bots are already included:
+```
+nightbot, streamelements, stay_hydrated_bot, botisimo, wizebot
 ```
 
 # Parser customization
