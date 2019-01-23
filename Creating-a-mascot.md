@@ -1,3 +1,6 @@
+# Mascot images
+*TODO*
+
 # Create a directory structure
 1. Create a subdirectory withing "Mascots" directory with a name of your mascot.
 2. Create following subdirectories within your mascot directory: "images", "audio"
