@@ -86,10 +86,14 @@ It is possible to define multiple replies for each message and have bot pick one
 ```
 **Adding multiple types of replies**
 ```
-        self.Messages["woofer_greet"] = [
+{
+    "Messages": {
+        "woofer_greet": [
             "[Hello;Hi;Hey;Hewwo;Ello] {sender}, can I have some treats please?",
             "[Hello;Hi;Hey;Hewwo;Ello] {sender}!? Are you here to pet me? Or to give me wet food? Either one is fine, just let me know! ^..^"
         ]
+    }
+}
 ```
 
 **Inline randomizer**
