@@ -1,6 +1,4 @@
-# Customize front-end
 You can use styles to customize front-end.
-
 ```
 {
     "Styles": {
