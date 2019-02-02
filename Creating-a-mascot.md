@@ -1,17 +1,36 @@
-# Mascot images
-*TODO*
+# Table of contents
+- [Page purpose](https://github.com/tomaae/WooferBot/wiki/Creating-a-mascot#page-purpose)
+- [Mascot images](https://github.com/tomaae/WooferBot/wiki/Creating-a-mascot#mascot-images)
+- [Directory structure](https://github.com/tomaae/WooferBot/wiki/Creating-a-mascot#directory-structure)
+- [Configure mascot](https://github.com/tomaae/WooferBot/wiki/Creating-a-mascot#configure-mascot)
 
-# Create a directory structure
+
+# Page purpose
+This page provides guidelines and explains how to create custom mascots.
+
+# Mascot images
+For smooth looking transitions, all mascot images should follow these guidelines:
+- All images should have identical image width and height
+- Mascot should be centered vertically in the image
+- Mascot's "feet" should be at same position from bottom
+
+Recommended poses:
+- Default idle pose
+- Greeting pose (commonly used for greeting new chatters)
+- Happy pose (commonly used for hosts, raids and shoutouts)
+- Excited (for humanoid)/Snacking(for animal) pose (commonly used for subs and bits)
+
+# Directory structure
 1. Create a subdirectory withing "Mascots" directory with a name of your mascot.
 2. Create following subdirectories within your mascot directory: "images", "audio"
 3. Create empty configuration file within your mascot directory: "mascot.json"
 
 *Example directory structure:*
 ```
-\mascots\mycat\
-\mascots\mycat\audio\
-\mascots\mycat\images\
-\mascots\mycat\mascot.json
+\mascots\mymascot\
+\mascots\mymascot\audio\
+\mascots\mymascot\images\
+\mascots\mymascot\mascot.json
 ```
 
 # Configure mascot
