@@ -1,8 +1,12 @@
 # Table of contents
+- [Page purpose](https://github.com/tomaae/WooferBot/wiki/Basic-configuration#page-purpose)
 - [Login information](https://github.com/tomaae/WooferBot/wiki/Basic-configuration#login-information)
 - [Various parameters](https://github.com/tomaae/WooferBot/wiki/Basic-configuration#various-parameters)
 - [Parser customization](https://github.com/tomaae/WooferBot/wiki/Basic-configuration#parser-customization)
 
+
+# Page purpose
+This page explains basic configuration such as authentication and global parameters.
 
 # Login information
 Login information for your twitch.tv account. These parameters are **mandatory** for bot to work.
