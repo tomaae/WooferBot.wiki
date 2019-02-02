@@ -1,10 +1,15 @@
 # Table of contents
+- [Page purpose](https://github.com/tomaae/WooferBot/wiki/Customize-notifications-and-commands#page-purpose)
 - [Customize notifications and commands](https://github.com/tomaae/WooferBot/wiki/Customize-notifications-and-commands#customize-notifications-and-commands)
 - [Customize user activities](https://github.com/tomaae/WooferBot/wiki/Customize-notifications-and-commands#customize-user-activities)
 - [Enabling/Disabling notifications and commands](https://github.com/tomaae/WooferBot/wiki/Customize-notifications-and-commands#enablingdisabling-notifications-and-commands)
 - [Mapping mascot poses to notifications and commands](https://github.com/tomaae/WooferBot/wiki/Customize-notifications-and-commands#mapping-mascot-poses-to-notifications-and-commands)
 - [Configuring custom timers/scheduled messages](https://github.com/tomaae/WooferBot/wiki/Customize-notifications-and-commands#configuring-custom-timersscheduled-messages)
 - [Configuring custom commands](https://github.com/tomaae/WooferBot/wiki/Customize-notifications-and-commands#configuring-custom-commands)
+
+
+# Page purpose
+This page explains how to customize notification, add custom commands and timers.
 
 # Customize notifications and commands
 "Messages" are used to customize replies to default notifications and commands.
