@@ -1,3 +1,12 @@
+# Table of contents
+- [Page purpose](https://github.com/tomaae/WooferBot/wiki/Customize-front-end#page-purpose)
+- [Styles](https://github.com/tomaae/WooferBot/wiki/Customize-front-end#styles)
+
+
+# Page purpose
+This page explains how to customize color, shape and other properties for a speech bubble.
+
+# Styles
 You can use styles to customize front-end.
 ```
 {
