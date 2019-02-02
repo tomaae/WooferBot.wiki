@@ -1,9 +1,13 @@
 # Table of contents
+- [Page purpose](https://github.com/tomaae/WooferBot/wiki/Installation-and-use#page-purpose)
 - [Requirements](https://github.com/tomaae/WooferBot/wiki/Installation-and-use#requirements)
 - [Installation](https://github.com/tomaae/WooferBot/wiki/Installation-and-use#installation)
 - [Add overlay](https://github.com/tomaae/WooferBot/wiki/Installation-and-use#add-overlay)
 - [Starting WooferBot](https://github.com/tomaae/WooferBot/wiki/Installation-and-use#starting-wooferbot)
 
+
+# Page purpose
+This page explains initial installation process and first run.
 
 # Requirements
 WooferBot requires [Python](https://www.python.org/) programming language to run.
