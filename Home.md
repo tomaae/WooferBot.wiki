@@ -7,4 +7,5 @@ Welcome to the WooferBot wiki!
   - [Basic configuration](https://github.com/tomaae/WooferBot/wiki/Basic-configuration)
   - [Customize front-end](https://github.com/tomaae/WooferBot/wiki/Customize-front-end)
   - [Customize notifications and commands](https://github.com/tomaae/WooferBot/wiki/Customize-notifications-and-commands)
+  - [Configure nanoleaf](https://github.com/tomaae/WooferBot/wiki/Configure-nanoleaf)
 - [Creating a mascot](https://github.com/tomaae/WooferBot/wiki/Creating-a-mascot)
