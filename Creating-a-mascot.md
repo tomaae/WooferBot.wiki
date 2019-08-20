@@ -50,30 +50,30 @@ Example:
         "Wave": {
             "Image": "wave.png",
             "MouthHeight": 87,
-            "Time": 5
+            "Time": 5000
         },
         "Happy": {
             "Image": "happy.png",
             "MouthHeight": 95,
-            "Time": 7
+            "Time": 7000
         },
         "Snack": {
             "Image": "snack.png",
             "MouthHeight": 90,
-            "Time": 7
+            "Time": 7000
         }
     },
     "mascotAudio": {
         "Wave": {
-            "Audio": "hi.mp3",
+            "Audio": ["hi.mp3", "hello.mp3"],
             "Volume": 0.2
         },
         "Happy": {
-            "Audio": "happy.mp3",
+            "Audio": ["happy.mp3"],
             "Volume": 0.2
         },
         "Snack": {
-            "Audio": "nom.mp3",
+            "Audio": ["nom.mp3"],
             "Volume": 0.2
         }
     },
@@ -99,7 +99,7 @@ Example:
 ***List of image parameters***
 - Image - Image file name (preferred: png for static, gif for animated)
 - MouthHeight - Height of mascot's mouth in this image. Message bubble arrow will be set to this height.
-- Time - Image duration (also used for timing in case of animated files)
+- Time - Duration in miliseconds (also used for timing in case of animated files)
 
 ***List of audio parameters***
 - Audio - Audio file name (preferred: mp3)
