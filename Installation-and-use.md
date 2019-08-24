@@ -23,9 +23,8 @@ Required modules:
 *You can clone master branch repository if you want latest features, but it may contain issues*
 2. Navigate to wooferbot directory on your filesystem.
 3. If you are using embedded python supplied with WooferBot, place python37 directory into wooferbot main directory
-4. To create initial configuration file, run `python37\python.exe wooferbot.py` for embedded python, or `python.exe wooferbot.py` for standard installation.
-5. Terminate WooferBot using ctrl+pause
-6. [Configure settings.json](https://github.com/tomaae/WooferBot/wiki/Basic-configuration) and customize as required
+4. To create initial configuration file, rename "settings.json.default" to "settings.json"
+5. [Configure settings.json](https://github.com/tomaae/WooferBot/wiki/Basic-configuration) and customize as required
 
 # Add overlay
 Add `overlay.html` as web source into your broadcasting software (OBS, etc...).  
