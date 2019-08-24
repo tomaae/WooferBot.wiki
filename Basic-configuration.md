@@ -29,7 +29,7 @@ Various configurable parameters.
 
 ```
 {
-    "CurrectMascot": "tabby",
+    "CurrectMascot": "malamute",
     "GlobalVolume": 0.2,
     "MinBits": 0,
     "Bots": []
@@ -42,13 +42,14 @@ Various configurable parameters.
 **MinBits** minimum amount of bits for triggering the notification
 
 **Bots** list of bots on your channel. This parameter is used for ignoring greetings
+
 Syntax:
 ```
 "Bots": ["mybot1", "mybot2"]
 ```
 Common bots are already included:
 ```
-nightbot, streamelements, stay_hydrated_bot, botisimo, wizebot
+nightbot, streamlabs, streamelements, stay_hydrated_bot, botisimo, wizebot
 ```
 
 # Parser customization
