@@ -2,8 +2,6 @@ WooferBot is fully customizable interactive mascot designed to be used as Browse
 
 All interactions are done on screen, bot does not write anything in chat.
 
-WooferBot is licensed under [GNU General Public License v3.0](https://github.com/tomaae/WooferBot/blob/master/LICENSE)
-
 # Features
 - Twitch notifications
   - Follow
