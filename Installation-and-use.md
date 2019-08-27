@@ -30,6 +30,7 @@ Required modules:
 Add `overlay.html` as web source into your broadcasting software (OBS, etc...).  
 Recommended width: 1000px  
 Recommended height: 500px  
+ *OBS seems to have an issue with "local file" option. If it does not work for you, open overlay.html in your browser and use URL instead*
 
 Best practices:
 - Do not use "Shutdown source when not visible"
