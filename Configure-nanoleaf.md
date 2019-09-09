@@ -41,5 +41,4 @@ Add "Nanoleaf" entry for pose mapping and enter Nanoleaf motion as its value.
             "Nanoleaf": "Orange Beat"
         }
     }
-}
 ```
