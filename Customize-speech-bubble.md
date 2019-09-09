@@ -9,7 +9,6 @@ This page explains how to customize color, shape and other properties for a spee
 # Styles
 You can use styles to customize front-end.
 ```
-{
     "Styles": {
         "BackgroundColor": "#fef7ed",
         "BorderColor": "#ffba70",
@@ -27,7 +26,6 @@ You can use styles to customize front-end.
         "HighlightTextShadowColor": "#ffba70",
         "HighlightTextShadowOffset": 3
     }
-}
 ```
 
 - "BorderRadius" - Border edge roundness (specify 0 for sharp borders)
