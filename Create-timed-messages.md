@@ -12,7 +12,6 @@ Allows to schedule a message to appear every X number of minutes.
 
 *Example:*
 ```
-{
     "ScheduledMessages": [
         {
             "Name": "Twitter",
@@ -23,7 +22,6 @@ Allows to schedule a message to appear every X number of minutes.
             "LastShown": 1544893802
         }
     ]
-}
 ```
 
 **List of parameters**
@@ -36,25 +34,23 @@ Allows to schedule a message to appear every X number of minutes.
 
 
 # Mapping mascot poses to timed messages
-PoseMapping allows you to map available mascot poses to notification and commands (including custom commands).
+PoseMapping allows you to map available mascot poses to timed messages.
 All notification and commands will use DEFAULT mapping unless a mapping is created for them.
 
 ```
-{
     "PoseMapping": {
         "DEFAULT": {
             "Image": "Wave",
             "Audio": "Wave"
         },
-        "!hello": {
+        "Twitter": {
             "Image": "Happy",
             "Audio": "Happy"
         }
     }
-}
 ```
 
-**List of predefined notification and commands**
+**List of predefined notification and commands, do not use**
 - new_chatter
 - greet
 - follow
