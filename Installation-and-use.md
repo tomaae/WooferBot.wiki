@@ -39,5 +39,4 @@ Best practices:
   *This approach will prevent using multiple web sources which would require more system resources and create possible conflicts or missed notifications*
 
 # Starting WooferBot
-To start WooferBot run `python37\python.exe wooferbot.py` for embedded python, or `python.exe wooferbot.py` for standard installation.  
-You can create a shortcut for easier execution.
+To start WooferBot run `wooferbot.cmd` for embedded python, or `python.exe wooferbot.py` for standard installation.
