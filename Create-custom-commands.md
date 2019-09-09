@@ -1,6 +1,6 @@
 # Table of contents
-- [Page purpose](https://github.com/tomaae/WooferBot/wiki/Customize-notifications-and-commands#page-purpose)
-- [Configuring custom commands](https://github.com/tomaae/WooferBot/wiki/Customize-notifications-and-commands#configuring-custom-commands)
+- [Page purpose](https://github.com/tomaae/WooferBot/wiki/Create-custom-commands#page-purpose)
+- [Configuring custom commands](https://github.com/tomaae/WooferBot/wiki/Create-custom-commands#configuring-custom-commands)
 
 
 # Page purpose
