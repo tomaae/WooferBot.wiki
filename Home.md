@@ -5,7 +5,7 @@ Welcome to the WooferBot wiki!
 - [Installation and use](https://github.com/tomaae/WooferBot/wiki/Installation-and-use)
 - Configuration:
   - [Basic configuration](https://github.com/tomaae/WooferBot/wiki/Basic-configuration)
-  - [Customize front-end](https://github.com/tomaae/WooferBot/wiki/Customize-speach-bubble)
+  - [Customize speech bubble](https://github.com/tomaae/WooferBot/wiki/Customize-speech-bubble)
   - [Customize notifications and commands](https://github.com/tomaae/WooferBot/wiki/Customize-notifications-and-commands)
   - [Configure nanoleaf](https://github.com/tomaae/WooferBot/wiki/Configure-nanoleaf)
 - [Creating a mascot](https://github.com/tomaae/WooferBot/wiki/Creating-a-mascot)
