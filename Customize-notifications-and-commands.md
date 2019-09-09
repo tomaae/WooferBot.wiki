@@ -3,7 +3,7 @@
 - [Customize notifications and commands](https://github.com/tomaae/WooferBot/wiki/Customize-notifications-and-commands#customize-notifications-and-commands)
 - [Customize user activities](https://github.com/tomaae/WooferBot/wiki/Customize-notifications-and-commands#customize-user-activities)
 - [Enabling/Disabling notifications and commands](https://github.com/tomaae/WooferBot/wiki/Customize-notifications-and-commands#enablingdisabling-notifications-and-commands)
-- [Mapping mascot poses to notifications and commands](https://github.com/tomaae/WooferBot/wiki/Customize-notifications-and-commands#mapping-mascot-poses-to-notifications-and-commands)
+- [Mapping mascot poses to notifications](https://github.com/tomaae/WooferBot/wiki/Customize-notifications-and-commands#mapping-mascot-poses-to-notifications)
 
 
 # Page purpose
@@ -15,24 +15,20 @@ It is possible to define multiple replies for each message and have bot pick one
 
 *Example:*
 ```
-{
     "Messages": {
         "woofer_sub": [
             "[Hello;Hi;Hey;Hewwo;Ello] {sender}, thank you for becoming our best friend ^..^"
         ]
     }
-}
 ```
 **Adding multiple types of replies**
 ```
-{
     "Messages": {
         "woofer_greet": [
             "[Hello;Hi;Hey;Hewwo;Ello] {sender}, can I have some treats please?",
             "[Hello;Hi;Hey;Hewwo;Ello] {sender}!? Are you here to pet me? Or to give me wet food? Either one is fine, just let me know! ^..^"
         ]
     }
-}
 ```
 
 **Inline randomizer**
@@ -70,13 +66,11 @@ Blank space at the beginning of activity test is **required**.
 
 *Example:*
 ```
-{
     "Activities": {
         "Game": [
             " and they were last playing {activity}"
         ]
     }
-}
 ```
 
 **List of substitutes**
@@ -104,12 +98,10 @@ By default, all notifications and commands are enabled.
 
 *Example:*
 ```
-{
     "Enabled": {
         "new_chatter": 0,
         "greet": 1
     }
-}
 ```
 0 - Disabled
 1 - Enabled
@@ -129,8 +121,8 @@ By default, all notifications and commands are enabled.
 - lurk
 - shoutout
 
-# Mapping mascot poses to notifications and commands
-PoseMapping allows you to map available mascot poses to notification and commands (including custom commands).
+# Mapping mascot poses to notifications
+PoseMapping allows you to map available mascot poses to notification.
 All notification and commands will use DEFAULT mapping unless a mapping is created for them.
 
 ```
@@ -144,7 +136,6 @@ All notification and commands will use DEFAULT mapping unless a mapping is creat
             "Audio": "Happy"
         }
     }
-}
 ```
 
 **List of predefined notification and commands**
