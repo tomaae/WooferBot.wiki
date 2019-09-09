@@ -40,6 +40,7 @@ PoseMapping allows you to map available mascot poses to notification and command
 All notification and commands will use DEFAULT mapping unless a mapping is created for them.
 
 ```
+{
     "PoseMapping": {
         "DEFAULT": {
             "Image": "Wave",
